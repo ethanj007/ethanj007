@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Ethan Joshua 👋
 
-<!--
-**ethanj007/ethanj007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Security Engineer Intern focused on **application security and DevSecOps**.
 
-Here are some ideas to get you started:
+## What I do
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Web and API penetration testing (black-box and grey-box), building automated security pipelines (SAST, dependency, secret and DAST scans), and vulnerability management.
+
+## Skills
+
+**Languages:** Python, Java
+
+**AppSec:** VAPT, JWT security, API threat modeling, Burp Suite
+
+**DevSecOps:** Jenkins, Snyk, Trivy, Semgrep, Grype, OWASP ZAP, Nuclei, DefectDojo
+
+**Tools:** Git, GitHub, GitLab, Docker, GitHub Actions, Postman
+
+## Projects
+
+Security projects are being added here soon: a Container Vulnerability Scanner and an API Endpoint Mapper Chrome extension.
+
+## Education
+
+B.Tech in Computer Science (Cybersecurity), SRM Institute of Science and Technology
+
+Open to AppSec and DevSecOps roles.
